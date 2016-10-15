@@ -1,1 +1,1 @@
-Welcome to the halosir wiki!
+https://github.com/HaloWordApp/halosir/wiki/Deployment-and-Operation
