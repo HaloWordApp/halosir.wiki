@@ -1,1 +1,1 @@
-https://github.com/HaloWordApp/halosir/wiki/Deployment-and-Operation
+[Deployment and Operation](https://github.com/HaloWordApp/halosir/wiki/Deployment-and-Operation)
